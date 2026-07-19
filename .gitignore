@@ -1,5 +1,17 @@
+# Virtual environment
 venv/
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Environment files
 .env
+
+# OS files
+.DS_Store
+Thumbs.db
